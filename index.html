@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Movie Database</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <script src="js/movies.js" type="module"></script>
+</head>
+
+<body>
+    <header>
+        <h1>The Movie Database</h1>
+    </header>
+    <nav>
+        <ul>
+            <!-- <li><a href="#" data-target="now-playing" title="Now Playing" class="selected">Now
+                    Playing</a></li>
+            <li><a href="#" data-target="popular" title="Popular" id="popular">Popular</a></li>
+            <li><a href="#" data-target="top-rated" title="Top Rated" id="top-rated">Top Rated</a></li>
+            <li><a href="#" data-target="Upcoming" title="Upcoming" id="upcoming">Upcoming</a></li> -->
+            <li><button id="nowPlayingBTN" data-target="now-playing" class="selected">Now Playing</button></li>
+            <li><button id="popularBTN" data-target="popular">Popular</button></li>
+            <li><button id="topRatedBTN" data-target="top-rated">Top Rated</button></li>
+            <li><button id="upcomingBTN" data-target="upcoming">Upcoming</button></li>
+        </ul>
+    </nav>
+    <main>
+        <section id="movies-container"></section>
+
+        <!-- Template -->
+        <template id="movie-template">
+            <article class="article">
+                <header>
+                    <h2 class="title"></h2>
+                </header>
+                <div class="content">
+                    <div class="img">
+                        <img class="poster" src="" alt="">
+                    </div>
+                    <div class="text">
+                        <p class="overview"></p>
+                        <div class="bold_txt">
+                            <p><strong>Original title: </strong><span class="original-title"></span></p>
+                        </div>
+                        <div class="bold_txt">
+                            <p><strong>Release date: </strong><span class="release-date"></span></p>
+                        </div>
+                    </div>
+                </div>
+            </article>
+        </template>
+    </main>
+    <footer>
+        <p>&copy; 2025 Frederikke Kjelstrup</p>
+    </footer>
+</body>
+
+</html>

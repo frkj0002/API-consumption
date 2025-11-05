@@ -1,0 +1,13 @@
+:root {
+    --fontTitle: Charter, 'Bitstream Charter', 'Sitka Text', Cambria, serif;
+    --fontMain: system-ui, sans-serif;
+
+    --colorBgMain: #321224;
+    --colorBgComplementary: #5F0B3F;
+    --colorBgNav: #9A001D;
+
+    --colorTxtLight: floralwhite;
+    --colorTxtDark: gray;
+    --colorTxtHover: antiquewhite;
+
+}
